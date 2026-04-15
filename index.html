@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Tienda Online Premium</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <!-- Main JS -->
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-store"></i>
+            <h1>TechStore</h1>
+        </div>
+        <div class="search-bar">
+            <i class="fa-solid fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Buscar productos...">
+        </div>
+        <div class="cart-icon" id="cartIcon">
+            <i class="fa-solid fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="products-section">
+            <h2>Nuestros Productos</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Productos dinámicos -->
+            </div>
+        </section>
+
+        <section class="cart-panel" id="cartPanel">
+            <div class="cart-header">
+                <h2>Tu Carrito</h2>
+                <button class="close-btn" id="closeCartBtn"><i class="fa-solid fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Items del carrito -->
+            </div>
+            <div class="cart-footer">
+                <div class="total-container">
+                    <span>Total:</span>
+                    <span class="total-amount" id="totalAmount">Gs. 0</span>
+                </div>
+                <!-- Required feature: generate PDF Document -->
+                <button class="checkout-btn" id="checkoutBtn">Generar Recibo (Checkout)</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Overlay para cuando el carrito está abierto -->
+    <div class="overlay" id="overlay"></div>
+</body>
+</html>
